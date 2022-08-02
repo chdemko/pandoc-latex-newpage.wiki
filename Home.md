@@ -1,6 +1,7 @@
 Explanation
 -----------
-All horizontal rules will be replaced by a new page (a `\cleardoublepage` command in LaTeX)
+All horizontal rules will be replaced by a new page
+(a `\clearpage` or a `\cleardoublepage` command in LaTeX)
 
 Example
 -------
